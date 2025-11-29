@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Student/Desktop/CANTILLO/my-project/src/app/about/page.tsx"],"sourcesContent":["import Link from \"next/link\";\r\nimport { Button } from \"@/components/ui/button\";\r\n\r\nexport default function AboutPage() {\r\n  return (\r\n    <section className=\"w-full py-20 px-6\">\r\n\r\n    \r\n\r\n      {/* ⭐ About Section */}\r\n      <div\r\n        className=\"max-w-5xl mx-auto rounded-3xl p-10 text-center shadow-xl\"\r\n        style={{\r\n          background: \"linear-gradient(to right, #0197b2, #ffd5d9)\",\r\n        }}\r\n      >\r\n        <h1 className=\"text-4xl font-bold text-white mb-4\">About Me</h1>\r\n        <p className=\"text-white text-lg\">\r\n          Hi! I'm currently learning web development and building my personal\r\n          portfolio. I enjoy coding, design, and creating interactive websites.\r\n        </p>\r\n      </div>\r\n    </section>\r\n  );\r\n}"],"names":[],"mappings":";;;;;;AAGe,SAAS;IACtB,qBACE,sRAAC;QAAQ,WAAU;kBAKjB,cAAA,sRAAC;YACC,WAAU;YACV,OAAO;gBACL,YAAY;YACd;;8BAEA,sRAAC;oBAAG,WAAU;8BAAqC;;;;;;8BACnD,sRAAC;oBAAE,WAAU;8BAAqB;;;;;;;;;;;;;;;;;AAO1C"}}]
+}
